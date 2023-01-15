@@ -47,3 +47,69 @@ this will create a new note at beat 0 with type 1, animating the color from blac
 `cutDirection`: `number(0-8)` - the direction the note is to be cut
 
 `angleOffset`: `number` - the offset of the notes cut direction angle
+
+`worldRotation`: `Vec3` - the world rotation of the note
+
+`position`: `Vec2` - the x, y of the note
+
+`njs`: `number` - the movement speed of the note
+
+`timeOffset`: `number` - the beat offset of the note's life
+
+`color`: `Vec4` - the static color of the note (r, g, b , a)
+
+`track`: `string` - the track to assign the note to
+
+`dissolve`: `Vec2 animation` - the animated dissolve of the note's body
+
+`dissolveArrow`: `Vec2 animation` - the animated dissolve of the note's arrow
+
+`animatePosition`: `Vec3 animtion` - the animated position of the note
+
+`definitePosition`: `Vec3 animation` - the animated definite position of the note
+
+`animateScale`: `Vec3 animation` - the animated scale of the note
+
+## Wall
+```js
+new Wall({
+    time: 10,
+    duration: 13,
+    color: [1, 1, 0, 1],
+    animateDissolve: [
+        [0, 0], [1, 1]
+    ]
+}).push()
+```
+this will create a wall at beat 0 with a duration of 13 beats, a yellow color and dissolving from 0 => 1
+### Params
+`time`: `number` - the beat to start the wall at
+
+`duration`: `number` - the time in beats that the wall will last
+
+`position`: `Vec 2` - the walls x and y position
+
+`width`: `number` - the walls vanilla width (sale on x axis)
+
+`height`: `number` - the walls vanilla height (scale on y axis)
+
+`color`: `Vec4` - the chroma color of the wall
+
+`scale`: `Vec2` - the **modded** scale of the wall ([x, y])
+
+`worldRotation`: `Vec3` - the world rotation of the wall
+
+`njs`: `Vec3` - the movement speed of the wall
+
+`timeOffset`: `number` - the offset in beats from the starting wall time
+
+`interactable`: `boolean` - if the wall can be interacted with by the player
+
+`definitePosition`: `Vec4 animation` - the walls animated definite position
+
+`animateRotation`: `Vec4 animation` - the rotation animation of the walls
+
+`animateLocalRotation`: `Vec4 animation` - the individual rotation animation of the wall
+
+`dissolve`: `Vec2 animation` - the dissolving animation of the wall
+

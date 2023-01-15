@@ -8,7 +8,8 @@
 
 
 # Minimizing functions
-before making changes to the script, select everything in it (ctrl + a) then press ctrl + shift + p and search for `Create Manual Folding Range From Selection`
+before making changes to the script, select everything in it (ctrl + a) then press ctrl + shift + p and search for \
+`Create Manual Folding Range From Selection`
 
 ![image](https://user-images.githubusercontent.com/111317032/212550971-35b1daea-279d-497e-af91-9af4b5100759.png)
 
@@ -113,3 +114,38 @@ this will create a wall at beat 0 with a duration of 13 beats, a yellow color an
 
 `dissolve`: `Vec2 animation` - the dissolving animation of the wall
 
+## Bomb
+```js
+new Bomb({
+    time: 12,
+    position: [1, 1],
+    interactable: false
+}).push()
+```
+this will make a bomb at beat 12 at position [1, 1] which is uninteractable
+### Params
+`time`: `number` - the time in beats for the bomb to start
+
+`position`: `Vec2` - the modded position of the bobm (x, y)
+
+`timeOffset`: `number` - the offset of the bomb's start time
+
+`worldRotation`: `Vec3` - the world rotation of the bomb
+
+`njs`: `number` - the movement speed of the bomb
+
+`color`: `Vec4` - the static chroma color of the bomb
+
+`interactable`: `boolean` - if the player can interact with the bomb
+
+`rotation`: `Vec3` - the static rotation of the bomb
+
+`dissolve`: `Vec2 animation` - the animated dissolve of the bomb
+
+`animatePositon`: `Vec4 animation` - the animated position of the bomb
+
+`definitePositon`: `Vec4 animation` - the animated **definite** position of the bomb
+
+`scale`: `Vec4 animation` - the animated scale of the bomb
+
+`animateColor`: `Vec5 animation` - the animated chroma color of the bomb

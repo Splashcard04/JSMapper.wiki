@@ -149,3 +149,203 @@ this will make a bomb at beat 12 at position [1, 1] which is uninteractable
 `scale`: `Vec4 animation` - the animated scale of the bomb
 
 `animateColor`: `Vec5 animation` - the animated chroma color of the bomb
+
+## Environment
+```js
+new Environment({
+    id: "Sun$",
+    lookup: lookup.regex,
+    duplicate: 1,
+    lightID: 100,
+    lightType: 0
+}).push()
+```
+this will duplicate everything matching "Sun$" with "Regex" lookup method with lightID 100 and light type 0
+
+### Params
+
+`id`: `string` - the id to lookup for this environment enhancement
+
+`lookup`: `string` - the lookup method for this environment enhancement
+
+`position`: `Vec3` - the position of the environment object
+
+`scale`: `Vec3` - the scale of the environment object
+
+`rotation`: `Vec3` - the rotation of the environment object
+
+`duplicate`: `number` - the number of times to duplicate this environment object
+
+`active`: `boolean` - is the environment piece active?
+
+`localPosition`: `Vec3` - the local position of selected environment pieces
+
+`localRotation`: `Vec3` - the local rotation of selected environment pieces
+
+`track`: `string` - the track value of the environment piece
+
+`lightID`: `number` - the light id of the environment piece (for lasers)
+
+`lightType`: `number` - the light type (light lane) of the environment piece (also for lasers)
+## Geometry
+```js
+new Geometry({
+    type: "Capsule",
+    material: {
+        material: "InterscopeCar",
+        shaderKeywords: []
+    }
+}).push()
+```
+### Params
+`type`: `string` - the shape of the geometry
+
+`material`: **{**
+
+   `color`: `Vec4` - the color of the geometry piece
+
+   `shader`: `string` - the shader of the geometry
+
+   `shaderKeywords`: `string[]` - literally nobody knows what this does
+
+   `track`: `string` - the track to assign the geometry to **which can only animate color**
+
+**}**
+
+`scale`: `Vec3` - the scale of the geometry piece
+
+`position`: `Vec3` - the position of the geometry peice
+
+`rotation`: `Vec3` 0 the rotation of the geometry piece
+
+## Custom Events
+
+### Animate Track
+```js
+new animateTrack({
+    time: 0,
+    track: "track",
+    animatePosition: [
+        [1, 1, 1, 0], [10, 10, 100 ,1]
+    ]
+}).push()
+```
+this will create an animate track starting at beat 0 named "track" animating the position
+#### Params
+
+`time`: `number` - the beat to start the animate track
+
+`track`: `string` - the name of the created animate track
+
+`animatePosition`: `Vec4 animation` - the position animation of the track
+
+`animateRotation`: `Vec4 animation` - the rotation animation of the track
+
+`animateScale`: `Vec4 animation` - the scale animation of the track
+
+`animateDissolve`: `Vec2 animation` - the dissolve animation of the track
+
+`animateDissolveArrow`: `Vec2 animation` - the arrow dissolve animation of the track
+
+`animateDefinitePosition`: `Vec4 animation` - the definite position animation of the track
+
+`animateScale`: `Vec4 animation` - the scale animation of the track
+
+`animateColor`: `Vec4 animation` - the color animation of the track
+
+### assignPlayerToTrack
+```
+new assignPlayerToTrack({
+    time: 0,
+    track: "track"
+}).push()
+```
+this will assign the player to track "track" at beat 0
+#### Params
+`time`: `number` - the time to assign the player to the track
+
+`track`: `number` - the name of the track to assign the player to
+
+### assignPathAnimation
+
+```js
+new assignPathAnimation({
+    time: 0,
+    animateColor: [
+        [0, 0, 0, 0], [1, 0, 1, 1]
+    ]
+}).push()
+```
+this will assign a path animation to all objects starting at beat 0 animating their color
+#### Params
+
+`time`: `number` - the time to assign the path animation
+
+`animatePosition`: `Vec4 animation` - the position animation of the objects
+
+`animateDissolve`: `Vec2 animation` - the dissolve animation of the objects
+
+`animateDissolveArrow`: `Vec2 animation` - the dissolve arrow animation of the objects
+
+`animateDefinitePosition`: `Vec4 animation` - the definite position animation of all the objects
+
+`animateScale`: `Vec4 animation` - the scale animation of the objects
+
+`animateColor`: `Vec4 animation` - the color animation of the objects
+
+### assignTrackParent
+```js
+new assignTrackParent({
+    childTracks: ["bruh", "hi there"],
+    parentTrack: "amazingtrack"
+}).push()
+```
+#### Params
+`time`: `number` - **unnecessary** the time to assign
+
+`childTracks`: `string[]` - the created child tracks
+
+`parentTrack`: `string` - the parent track of the child tracks
+
+# Fog
+## staticFog
+```js
+new staticFog({
+    attenuation: 0.001,
+    startY: 0
+}).push()
+```
+this will create static fog in your map with attenuation of 0.001 and startY of 0
+### Params
+`attenuation`: `number` - the density(attenuation) of the fog
+
+`offset`: `number` - the offset of the fog
+
+`startY`: `number` - the starting y value of the fog
+
+`height`: the height of the fog
+
+## lightEvent
+```js
+new lightEvent({
+    time: 0,
+    type: lightTypes.billieLeft,
+    value: lightValues.fade
+}).push()
+this will create a fade light event at time 0, type of the billie extra left lasers
+```
+### Params
+`time`: `number` - the time of the light event
+
+`type`: `number` - the type (light lane) of the event
+
+`value`: `number` - the value(fade / on etc.)
+
+`floatValue`: `number` - the float value of the light event
+
+`color`: `Vec4` - the chroma color of the light event
+
+`lightID`: `number` - the targeted lightID of the event
+
+# Future
+This mapper could absolutely use more features, more utils and classes and the such.  If you find a bug **PLEASE** dm me on discord @splashcard#2121 or submit an issue through github so that I can fix it, thank you for reading and have a good day.

@@ -563,7 +563,7 @@ wallsBetween(0, 50, {
 each `between` function will assign manually written JSON data to objects between 2 time points
 
 # Manual pushing
-if you are big into JSON data and writing, JSmapper has constants for difficulty arrays so that you can push thing manually yourself
+if you are big into JSON data and manual JSON editing, JSmapper has constants for difficulty arrays so that you can push thing manually yourself
 ```js
 notes.push({
     "b": 0,

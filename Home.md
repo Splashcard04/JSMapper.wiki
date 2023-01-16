@@ -1,9 +1,9 @@
 # JSMapper
 ![untitled](https://user-images.githubusercontent.com/111317032/212550210-99e92ce4-ef56-4a60-85f5-05ae330e8d9c.png)
 
-# Notes and Faqs
-* JSMapper is intended for users with little to medium amounts of coding experience, if you have any experience with typescript or are slightly more experienced in coding, I woud reccommend [ReMapper](https://github.com/swifter1243/remapper)
-* All utils, classes and functions are currently contained in the script.js file, this will hopefully be adressed in a future update but for now - I will tell you how to minimize all the classes and functions so that they are less annoying
+# Notes and FAQs
+* JSMapper is intended for users with little to medium amounts of coding experience, if you have any experience with typescript or are slightly more experienced in coding, I would recommend [ReMapper](https://github.com/swifter1243/remapper)
+* All utils, classes and functions are currently contained in the script.js file, this will hopefully be addressed in a future update but for now - I will tell you how to minimize all the classes and functions so that they are less annoying
 
 
 
@@ -254,7 +254,7 @@ this will create an animate track starting at beat 0 named "track" animating the
 `animateColor`: `Vec4 animation` - the color animation of the track
 
 ### assignPlayerToTrack
-```
+```js
 new assignPlayerToTrack({
     time: 0,
     track: "track"

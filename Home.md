@@ -3,20 +3,31 @@
 
 # Notes and FAQs
 * JSMapper is intended for users with little to medium amounts of coding experience, if you have any experience with typescript or are slightly more experienced in coding, I would recommend [ReMapper](https://github.com/swifter1243/remapper)
-* All utils, classes and functions are currently contained in the script.js file, this will hopefully be addressed in a future update but for now - I will tell you how to minimize all the classes and functions so that they are less annoying
+## Prequesites
+* You must have [Node.js](https://nodejs.org/) installed
+* it is heavily suggested to have [Visual Studio Code](https://code.visualstudio.com) installed
 
+# Getting Started
+in vsc (visual studio code) go to terminal -> new terminal
+![image](https://user-images.githubusercontent.com/111317032/212730656-bcaabaf1-dd43-4a36-a862-746e2b90f429.png)
+then run 
+```powershell
+npm i splashcard_jsmapper
+```
+this will install the main js file to your node modules directory in your map. 
+now create a new `.js` file and call it `script.js`
 
+![image](https://user-images.githubusercontent.com/111317032/212731247-25de1fb2-bba5-4878-9e88-7c20b8570ff7.png)
 
-# Minimizing functions
-before making changes to the script, select everything in it (ctrl + a) then press ctrl + shift + p and search for \
-`Create Manual Folding Range From Selection`
-
-![image](https://user-images.githubusercontent.com/111317032/212550971-35b1daea-279d-497e-af91-9af4b5100759.png)
-
- click on it and all of the src code will be folded and much less annoying
- 
- # Getting Started
- This section of the docs will cover each class and function with examples, make sure to start your code **AFTER** the folded source code
+in the script, write
+```js
+const { Map } = require(`splashcard_jsmapper`)
+```
+going forward with scripting, you can add other features to your script by adding them to the curly braces
+```js
+const { Map, cinemaScreen, Wall, Environment, lookup, lightEvent } = require(`splashcard_jsmapper`)
+```
+# Start Scripting
  ## Initializing a map
  ```js
  const eyelids = new Map("ExpertPlusLawless.dat", "ExpertPlusStandard.dat")

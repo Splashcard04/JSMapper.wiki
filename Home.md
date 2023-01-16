@@ -9,7 +9,9 @@
 
 # Getting Started
 in vsc (visual studio code) go to terminal -> new terminal
+
 ![image](https://user-images.githubusercontent.com/111317032/212730656-bcaabaf1-dd43-4a36-a862-746e2b90f429.png)
+
 then run 
 ```powershell
 npm i splashcard_jsmapper

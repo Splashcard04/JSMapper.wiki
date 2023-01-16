@@ -321,6 +321,36 @@ new assignTrackParent({
 
 `parentTrack`: `string` - the parent track of the child tracks
 
+# Cinema Screens
+```js
+new cinemaScreen({
+    videoID: "ADFakdpASahj",
+    position: [0, 10, 14],
+    bloom: 2
+}).push()
+```
+this will make a cinema screen with video id of `ADFakdpASahj` and at position `[0, 10, 14]`
+### Params
+`videoID`: `string` - the youtube ID of the cinema video
+
+`videoFile`: `string` - the video file name with extension
+
+`position`: `Vec3` - the position of the screen
+
+`rotation`: `Vec3` - the rotation of the screen
+
+`duration`: `number` - the duration for the cinema video to last
+
+`loop`: `boolean` - does the video loop?
+
+`height`: `number` - the height of the screen
+
+`transparency`: `boolean` - does the screen have transparency?
+
+`bloom`: `number` - the screen's bloom intensity
+
+`curvature`: `number` - the screen curvature amount
+
 # Models
 ##### Note
 * all model features read `.rmmodel` files, more on that [here](https://github.com/Swifter1243/ReMapper-Blender-Exporter)

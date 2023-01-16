@@ -308,7 +308,10 @@ new assignTrackParent({
 `parentTrack`: `string` - the parent track of the child tracks
 
 # Models
-all model features read `.rmmodel` files, more on that [here](https://github.com/Swifter1243/ReMapper-Blender-Exporter)
+##### Note
+* all model features read `.rmmodel` files, more on that [here](https://github.com/Swifter1243/ReMapper-Blender-Exporter)
+* models to not currently support animation
+* model to wall's anchor is currently *slightly* off of normal
 ## modelToEnvironment
 ```js
 new modelToEnvironment("scene", {

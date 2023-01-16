@@ -8,6 +8,8 @@
 * it is heavily suggested to have [Visual Studio Code](https://code.visualstudio.com) installed
 
 # Getting Started
+first, right click on your map folder and click `open with code`
+
 in vsc (visual studio code) go to terminal -> new terminal
 
 ![image](https://user-images.githubusercontent.com/111317032/212730656-bcaabaf1-dd43-4a36-a862-746e2b90f429.png)
@@ -40,6 +42,58 @@ const { Map, cinemaScreen, Wall, Environment, lookup, lightEvent } = require(`sp
 ```js
 eyelids.save()
 ```
+
+## Map Config
+```js
+eyelids.config({
+    beatmapCharachter: charachter.Standard,
+    require: [
+        "Chroma",
+        "Noodle Extensions"
+    ],
+    settings: {
+        disableChroma: false,
+        mirrorQuality: 3
+    }
+})
+```
+* for config you will have to specify a beatmap character to push your settings / requirements to, a beatmap character is the `Standard` in `ExpertPlusStandard` and the `Lawless` in `ExperetPlusLawless` and the such, there is also a constant for standard and lawless characters called `character` which is shown used above.
+### Requirements
+you can add a requirement with the map config method, `require: []`, all contents of this array will be added to the requirements array in the info file
+### Suggestions
+suggestions are similar to requirements, you can use the map config method `suggest: []` and all contents of this array will be added to the suggestion array for your difficulty
+### Settings
+you can also add heck settings to your map
+```js
+eyelids.config({
+    beatmapCharachter: character.Standard,
+    settings: {
+        disableChroma: false,
+        mirrorQuality: 3,
+        shockwaveParticles: 1
+    }
+})
+```
+settings are contained in a set of curly brackets within the map's config method as shown above. 
+#### Setting Options
+`mirrorQuality`: `number 1| 2| 3` - the quality of mirror reflections in the diff
+
+`noHud`: `boolean` - is player hud disabled for this diff?
+
+`advancedHud`: `boolean` - is advanced hud enabled for this diff?
+
+`bloom`: `number 0| 1` - the value of bloom in the diff
+
+`disableEnvironmentEnhancements`: `boolean` = are Chroma environment enhancements disabled for this diff?
+
+`smoke`: `number 0|1` - the value of smoke particles in this diff
+
+`shockwaveParticles`: `number` - the max amount of shockwave particles in the diff
+
+`burnMarks`: `boolean` - are saber burn mark enabled for this diff?
+
+`disableChroma`: `boolean` - are chroma features enabled for this diff?
+
 remember that you can replace the map variable, eyelids just happens to be the name of my map
 # Objects 
 * on each object's `.push()` statment, there is one argument titled `fake`, if this is set true - the object will be pushed to the fake array for the designated object, if false - it will be pushed to the vanilla version of its respective object.  This defaults to true.

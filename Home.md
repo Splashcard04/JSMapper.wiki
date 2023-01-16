@@ -380,6 +380,26 @@ this will create static fog in your map with attenuation of 0.001 and startY of 
 
 `height`: the height of the fog
 
+### animateFog
+```js
+new animateFog({
+    attenuation: [
+        [0, 0], [0.001,1]
+    ],
+    track: "track"
+}).push()
+```
+### Params
+`time`: `number` - the time to animate the fog
+
+`track`: `string` - the track to animate the fog with
+
+`attenuation`: `Vec2 animation` - the attenuation animation of the fog
+
+`offset`: `Vec2 animation` - the offset animation of the fog
+
+`height`: `Vec2 animation` - the height animation of the fog
+
 ## lightEvent
 ```js
 new lightEvent({

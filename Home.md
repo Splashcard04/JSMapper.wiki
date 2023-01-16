@@ -422,5 +422,76 @@ this will create a fade light event at time 0, type of the billie extra left las
 
 `lightID`: `number` - the targeted lightID of the event
 
+# Utils
+JSmapper currently has a random function
+```js
+rand(min, max)
+```
+a notes between function
+```js
+notesBetween(time, timeEnd, {
+   "position": [0, 0] //JSON formatting
+})
+```
+an arcs between function
+```js
+arcsBetween(0, 50, {
+    "animation": {
+        "position": [
+            [0, 0, 0, 0], [10, 10, 0, 1]
+        ]
+    }
+})
+```
+a chains between function
+```js
+chainsBetween(0, 50, {
+    "animation": {
+        "dissolve": [
+            [0, 0], [1, 1]
+        ]
+    }
+})
+```
+and a walls between function
+```js
+wallsBetween(0, 50, {
+    "coordinates": [10, 0]
+})
+```
+each `between` function will assign manually written JSON data to objects between 2 time points
+
+# Manual pushing
+if you are big into JSON data and writing, JSmapper has constants for difficulty arrays so that you can push thing manually yourself
+```js
+notes.push({
+    "b": 0,
+    "x": 0,
+    "y": 1,
+    "c": 1,
+    "d": 6,
+    "a": 0
+})
+```
+**list of difficulty array constants**
+
+`notes` - colorNotes array
+
+`fakeNotes` - fake color notes array
+
+`wall` - obstacles array
+
+`fakeWalls` - fake obstacles array
+
+`bombs` - bomb notes arrya
+
+`fakeBombs` - fake bomb note arrays
+
+`chains` - burst sliders array
+
+`fakeChains` - fake burst slider array
+
+`arcs` - sliders array
+
 # Future
 This mapper could absolutely use more features, more utils and classes and the such.  If you find a bug **PLEASE** dm me on discord @splashcard#2121 or submit an issue through github so that I can fix it, thank you for reading and have a good day.

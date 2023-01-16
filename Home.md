@@ -29,6 +29,7 @@ eyelids.save()
 ```
 remember that you can replace the map variable, eyelids just happens to be the name of my map
 # Objects 
+* on each object's `.push()` statment, there is one argument titled `fake`, if this is set true - the object will be pushed to the fake array for the designated object, if false - it will be pushed to the vanilla version of its respective object.  This defaults to true.
 ## Notes
 ```js
 new Note({

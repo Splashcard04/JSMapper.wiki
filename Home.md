@@ -307,6 +307,61 @@ new assignTrackParent({
 
 `parentTrack`: `string` - the parent track of the child tracks
 
+# Models
+all model features read `.rmmodel` files, more on that [here](https://github.com/Swifter1243/ReMapper-Blender-Exporter)
+## modelToEnvironment
+```js
+new modelToEnvironment("scene", {
+    id: "\[\27\]DayAndNight\.\[\0\]Day\.\[\1\]DirectionalLightFront",
+    lookup: "Regex",
+    lightID: 58
+}).push()
+```
+this will make a billie directional light for each object in the model with light id 58
+### Params
+`path`: `string` - the path to the `.rmmodel` file **WITHOUT** the file extension
+`settings`: {
+   `id`: `string` the id of the environment piece to assign
+   `lookup`: `string` the lookup method to find the environment piece
+   `lightID`: `number` - the light id (for lasers)
+   `lightType`: `number` - the light type (for lasers)
+}
+## modelToGeometry
+```js
+new modeltoGeometry("scene", {
+    type: "Cube",
+    material: {
+        shader: "Standard",
+        shaderKeywords: []
+    }
+}).push()
+```
+this will create a geometry cube for each object in the model with a standard shader
+### Params
+`path`: `string` - the path to the `.rmmodel` file **WITHOUT** the file extension
+
+`settings` {
+   `type`: `string` - the shape of the geometry
+   `material`: {
+      `color`: `Vec4` - the color of the objects
+      `shader`: `string` - the shader of the objects
+      `shaderKeywords`: `string[]` - the shader keywords of the objects
+   }
+}
+
+## modelToWall
+```js
+new modelToWall("scene", {
+    time: 0,
+    duration: 15
+}).push()
+```
+this will create walls with color matching **blender viewport color** from beat 0 until beat 15
+
+### Params
+`time`: `number` - the time in beats that the model walls will start
+
+`duration`: `number` - the time in beats that the model walls will last
 # Fog
 ## staticFog
 ```js

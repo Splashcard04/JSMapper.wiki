@@ -228,7 +228,7 @@ this will duplicate everything matching "Sun$" with "Regex" lookup method with l
 new Geometry({
     type: "Capsule",
     material: {
-        material: "InterscopeCar",
+        shader: "InterscopeCar",
         shaderKeywords: []
     }
 }).push()

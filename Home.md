@@ -574,9 +574,9 @@ wallsBetween(0, 50, {
 each `between` function will assign manually written JSON data to objects between 2 time points
 
 # Manual pushing
-if you are big into JSON data and manual JSON editing, JSmapper has constants for difficulty arrays so that you can push thing manually yourself
+if you are big into JSON data and manual JSON editing, JSmapper also allows for you to manually create object JSON and push it do the difficulty
 ```js
-notes.push({
+diff.colorNotes.push({
     "b": 0,
     "x": 0,
     "y": 1,
@@ -585,25 +585,7 @@ notes.push({
     "a": 0
 })
 ```
-**list of difficulty array constants**
-
-`notes` - colorNotes array
-
-`fakeNotes` - fake color notes array
-
-`wall` - obstacles array
-
-`fakeWalls` - fake obstacles array
-
-`bombs` - bomb notes arrya
-
-`fakeBombs` - fake bomb note arrays
-
-`chains` - burst sliders array
-
-`fakeChains` - fake burst slider array
-
-`arcs` - sliders array
+you can find the names of the arrays for each object in your `difficulty.dat` file
 
 # Future
 This mapper could absolutely use more features, more utils and classes and the such.  If you find a bug **PLEASE** dm me on discord @splashcard#2121 or submit an issue through github so that I can fix it, thank you for reading and have a good day.

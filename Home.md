@@ -42,6 +42,7 @@ const { Map, cinemaScreen, Wall, Environment, lookup, lightEvent } = require(`sp
 ```js
 eyelids.save()
 ```
+remember that you can replace the map variable, eyelids just happens to be the name of my map
 
 ## Map Config
 ```js
@@ -94,7 +95,17 @@ settings are contained in a set of curly brackets within the map's config method
 
 `disableChroma`: `boolean` - are chroma features enabled for this diff?
 
-remember that you can replace the map variable, eyelids just happens to be the name of my map
+### Map colors
+```js
+map.config({
+    beatmapCharachter: "Standard",
+    colors: {
+        left: [1, 0, 0, 1],
+        right: [0, 0, 0, 0]
+    }
+})
+```
+you can set environment (light and note) color overrides by using the `color` setting in map config as shown above
 # Objects 
 * on each object's `.push()` statment, there is one argument titled `fake`, if this is set true - the object will be pushed to the fake array for the designated object, if false - it will be pushed to the vanilla version of its respective object.  This defaults to true.
 ## Notes

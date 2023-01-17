@@ -52,9 +52,9 @@ eyelids.config({
         "Chroma",
         "Noodle Extensions"
     ],
-    noteColors: {
-       left: { r: 0, g: 0, b: 0 }
-    }
+    suggest: [
+       "Cinema"
+    ]
 })
 ```
 * for config you will have to specify a beatmap character to push your settings / requirements to, a beatmap character is the `Standard` in `ExpertPlusStandard` and the `Lawless` in `ExperetPlusLawless` and the such, there is also a constant for standard and lawless characters called `character` which is shown used above.
@@ -63,21 +63,6 @@ you can add a requirement with the map config method, `require: []`, all content
 ### Suggestions
 suggestions are similar to requirements, you can use the map config method `suggest: []` and all contents of this array will be added to the suggestion array for your difficulty
 
-### Map colors
-```js
-map.config({
-    beatmapCharachter: "Standard",
-    noteColors: {
-        left: { r: 0, g: 2, b: 1 },
-        right: { r: 0, g: 0, b: 1 }
-    },
-    lightColors: {
-        left: { r: 0, g: 1, b: 0 },
-        right: { r: 0, g: 0, b: 1 }
-    }
-})
-```
-you can set environment (light and note) color overrides by using the `color` setting in map config as shown above
 # Objects 
 * on each object's `.push()` statment, there is one argument titled `fake`, if this is set true - the object will be pushed to the fake array for the designated object, if false - it will be pushed to the vanilla version of its respective object.  This defaults to true.
 ## Notes

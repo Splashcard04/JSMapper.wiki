@@ -52,9 +52,8 @@ eyelids.config({
         "Chroma",
         "Noodle Extensions"
     ],
-    settings: {
-        disableChroma: false,
-        mirrorQuality: 3
+    noteColors: {
+       left: { r: 0, g: 0, b: 0 }
     }
 })
 ```
@@ -63,45 +62,18 @@ eyelids.config({
 you can add a requirement with the map config method, `require: []`, all contents of this array will be added to the requirements array in the info file
 ### Suggestions
 suggestions are similar to requirements, you can use the map config method `suggest: []` and all contents of this array will be added to the suggestion array for your difficulty
-### Settings
-you can also add heck settings to your map
-```js
-eyelids.config({
-    beatmapCharachter: character.Standard,
-    settings: {
-        disableChroma: false,
-        mirrorQuality: 3,
-        shockwaveParticles: 1
-    }
-})
-```
-settings are contained in a set of curly brackets within the map's config method as shown above. 
-#### Setting Options
-`mirrorQuality`: `number 1| 2| 3` - the quality of mirror reflections in the diff
-
-`noHud`: `boolean` - is player hud disabled for this diff?
-
-`advancedHud`: `boolean` - is advanced hud enabled for this diff?
-
-`bloom`: `number 0| 1` - the value of bloom in the diff
-
-`disableEnvironmentEnhancements`: `boolean` = are Chroma environment enhancements disabled for this diff?
-
-`smoke`: `number 0|1` - the value of smoke particles in this diff
-
-`shockwaveParticles`: `number` - the max amount of shockwave particles in the diff
-
-`burnMarks`: `boolean` - are saber burn mark enabled for this diff?
-
-`disableChroma`: `boolean` - are chroma features enabled for this diff?
 
 ### Map colors
 ```js
 map.config({
     beatmapCharachter: "Standard",
-    colors: {
-        left: [1, 0, 0, 1],
-        right: [0, 0, 0, 0]
+    noteColors: {
+        left: { r: 0, g: 2, b: 1 },
+        right: { r: 0, g: 0, b: 1 }
+    },
+    lightColors: {
+        left: { r: 0, g: 1, b: 0 },
+        right: { r: 0, g: 0, b: 1 }
     }
 })
 ```

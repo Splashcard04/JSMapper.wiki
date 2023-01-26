@@ -39,12 +39,7 @@ As mentioned in the README, there are 2 main options for running your script and
 ### Manual Running
 you can easily run by pressing `f5`, everything will be logged to the vscode terminal and it works just fine
 ### Batch Running
-* Prequesite [nodemon](https://www.npmjs.com/package/nodemon) (`npm i nodemon`)
-You can find the batch file in the [releases](https://github.com/Splashcard04/JSMapper/releases), download it and place it in your map folder.  You can then right click and press run as administrator.  This will open a window acting as your console and it will run your script on save.
-in order to activate nodemon and refresh on save, run
-```powershell
-nodemon script.js
-```
+You can find the batch file in the [releases](https://github.com/Splashcard04/JSMapper/releases), download it and place it in your map folder.  Double click it to run, it will run your script then pause until you press a key to reload it.
 # Start Scripting
  ## Initializing a map
  ```js

@@ -35,14 +35,12 @@ const { Map, cinemaScreen, Wall, Environment, lookup, lightEvent } = require(`sp
 # Running
 As mentioned in the README, there are 2 main options for running your script and applying changes:
 * Manual running each time
-* Refresh on save with [nodemon](https://www.npmjs.com/package/nodemon)
+* Refresh on save with batch
 ### Manual Running
 you can easily run by pressing `f5`, everything will be logged to the vscode terminal and it works just fine
-### Nodemon
-nodemon is an npm package meaning you will have to install it alongside JSM
-```powershell
-npm i nodemon
-```
+### Batch Running
+* Prequesite [nodemon](https://www.npmjs.com/package/nodemon) (`npm i nodemon`)
+You can find the batch file in the [releases](https://github.com/Splashcard04/JSMapper/releases), download it and place it in your map folder.  You can then right click and press run as administrator.  This will open a window acting as your console and it will run your script on save.
 in order to activate nodemon and refresh on save, run
 ```powershell
 nodemon script.js

@@ -263,6 +263,15 @@ new Geometry({
 
 `rotation`: `Vec3` 0 the rotation of the geometry piece
 
+### Geometry Materials
+you can create a pre made geometry material like this
+diff.customData.materials.MatName = {
+   shader: "OpaqueLight",
+   shaderKeywords: []
+}
+```
+this is a manual method for pushing to the customData / mateirals section
+
 ## Custom Events
 
 ### Animate Track

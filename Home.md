@@ -415,13 +415,23 @@ this will make a billie directional light for each object in the model with ligh
 }
 ## modelToGeometry
 ```js
-new modeltoGeometry("scene", {
+const scene = new modeltoGeometry("scene", {
     type: "Cube",
     material: {
         shader: "Standard",
         shaderKeywords: []
     }
-}).push()
+})
+
+scene.addObjects("redCube", {
+   type: "Cube",
+   material: {
+      color: [1, 0, 0, 1],
+      shader: "Standard"
+   }
+})
+
+scene.push()
 ```
 this will create a geometry cube for each object in the model with a standard shader
 ### Params
@@ -435,6 +445,8 @@ this will create a geometry cube for each object in the model with a standard sh
       `shaderKeywords`: `string[]` - the shader keywords of the objects
    }
 }
+### adding objects
+you can add a group of objects by assigning them to a material in blender then using that material name in the `.addGroup()` method.  From there just specify the type and material for the added geometry object
 
 ## modelToWall
 ```js
